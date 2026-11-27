@@ -13,7 +13,7 @@
 
 ## 👋 Sobre mí
 
-Soy estudiante de Ingeniería de Sistemas Computacionales en la UPN (becario de Innovación y finalista en innovación CATI) y futuro **Desarrollador Full Stack Java** en modalidad remota, enfocado en construir aplicaciones web limpias, escalables y mantenibles. Trabajo entre APIs *backend*, bases de datos relacionales/en la nube e interfaces *frontend*, combinando disciplina, mejora continua y entrega práctica de software.
+Soy estudiante de Ingeniería de Sistemas Computacionales en la UPN y **Desarrollador Full Stack Java**, enfocado en construir aplicaciones web limpias, escalables y mantenibles. Trabajo entre APIs *backend*, bases de datos relacionales/en la nube e interfaces *frontend*, combinando disciplina, mejora continua y entrega práctica de software.
 
 ---
 
