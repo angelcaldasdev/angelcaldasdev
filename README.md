@@ -15,29 +15,47 @@
 
 ---
 
+<div align="center">
+
 ## 🙋‍♂️ Sobre mí
 
-- 💼 **Actualmente:** Construyendo proyectos personales y académicos con Java y tecnologías web.
-- 🎓 **Educación:** Estudiante de *Ingeniería de Sistemas Computacionales* en la UPN.
-- 🛠️ **En proceso de aprendizaje:** Profundizando en Java, Spring Boot, Angular y TypeScript.
-- 🌐 **Idiomas:** Español (nativo) | Inglés (básico).
-- 🎯 **Objetivo:** Desarrollarme como Full Stack Java en el sector bancario y, más adelante, en modalidad remota internacional.
+💼 <b>Actualmente:</b> Desarrollando proyectos personales y académicos con Java y tecnologías web.<br>
+🛠️ <b>Aprendiendo:</b> Java, Spring Boot, Angular y TypeScript.<br>
+🌐 <b>Idiomas:</b> Español (nativo) · Inglés (básico).<br>
+🎯 <b>Objetivo:</b> Conseguir mi primera oportunidad como <b>Desarrollador Backend Junior</b> o <b>Full Stack Junior</b>.
+
+</div>
 
 ---
 
-## 🎓 Formación & Certificaciones
+<div align="center">
 
-### Formación académica
+## 🎓 Formación Académica
 
-- 🏛️ **Ingeniería de Sistemas Computacionales** — *Universidad Privada del Norte (UPN)*
-  - 2.º ciclo culminado · Inicio del 3.º ciclo en marzo de 2027
+🏛️ <b>Ingeniería de Sistemas Computacionales</b><br>
+<i>Universidad Privada del Norte (UPN)</i> · En curso
 
-### Certificaciones
+</div>
 
-- 📜 Gestión de Proyectos bajo el Enfoque Scrum — *PIT, Universidad Nacional de Ingeniería (UNI)* · Nov. 2026
-- 📜 Desarrollo Back-End (Nivel Básico) — *Ministerio de Trabajo y Promoción del Empleo (MTPE)* · 30 horas · Nota: 20/20 · Sept. 2026
-- 📜 Desarrollo Front-End (Nivel Básico) — *Ministerio de Trabajo y Promoción del Empleo (MTPE)* · 30 horas · Nota: 17/20 · Sept. 2026
-- 📜 Introducción a la Ciberseguridad / Introducción al IoT y Transformación Digital — *Cisco Networking Academy* · Jul. 2026
+---
+
+<div align="center">
+
+## 📜 Certificaciones
+
+<b>Gestión de Proyectos bajo el Enfoque Scrum</b><br>
+<i>PIT, Universidad Nacional de Ingeniería (UNI)</i> · Nov. 2026
+
+<b>Desarrollo Back-End (Nivel Básico)</b><br>
+<i>Ministerio de Trabajo y Promoción del Empleo (MTPE)</i> · 30 horas · Nota: 20/20 · Sept. 2026
+
+<b>Desarrollo Front-End (Nivel Básico)</b><br>
+<i>Ministerio de Trabajo y Promoción del Empleo (MTPE)</i> · 30 horas · Nota: 17/20 · Sept. 2026
+
+<b>Introducción a la Ciberseguridad / Introducción al IoT y Transformación Digital</b><br>
+<i>Cisco Networking Academy</i> · Jul. 2026
+
+</div>
 
 ---
 
