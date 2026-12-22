@@ -22,7 +22,8 @@
 💼 <b>Actualmente:</b> Desarrollando proyectos personales y académicos con Java y tecnologías web.<br>
 🛠️ <b>Aprendiendo:</b> Java, Spring Boot, Angular y TypeScript.<br>
 🌐 <b>Idiomas:</b> Español (nativo) · Inglés (básico).<br>
-🎯 <b>Objetivo:</b> Conseguir mi primera oportunidad como <b>Desarrollador Backend Junior</b> o <b>Full Stack Junior</b>.
+🎯 <b>Objetivo:</b> Conseguir trabajo como <b>Desarrollador Backend Junior</b> o <b>Full Stack Junior</b>.<br>
+📚 <b>Formación continua:</b> Me capacito constantemente para fortalecer mis habilidades como desarrollador.
 
 </div>
 
@@ -43,17 +44,10 @@
 
 ## 📜 Certificaciones
 
-<b>Gestión de Proyectos bajo el Enfoque Scrum</b><br>
-<i>PIT, Universidad Nacional de Ingeniería (UNI)</i> · Nov. 2026
-
-<b>Desarrollo Back-End (Nivel Básico)</b><br>
-<i>Ministerio de Trabajo y Promoción del Empleo (MTPE)</i> · 30 horas · Nota: 20/20 · Sept. 2026
-
-<b>Desarrollo Front-End (Nivel Básico)</b><br>
-<i>Ministerio de Trabajo y Promoción del Empleo (MTPE)</i> · 30 horas · Nota: 17/20 · Sept. 2026
-
-<b>Introducción a la Ciberseguridad / Introducción al IoT y Transformación Digital</b><br>
-<i>Cisco Networking Academy</i> · Jul. 2026
+📜 <b>Gestión de Proyectos bajo el Enfoque Scrum</b> · <i>PIT - UNI</i> · Nov. 2026<br>
+📜 <b>Desarrollo Back-End (Nivel Básico)</b> · <i>MTPE</i> · 30 h · Nota: 20/20 · Sept. 2026<br>
+📜 <b>Desarrollo Front-End (Nivel Básico)</b> · <i>MTPE</i> · 30 h · Nota: 17/20 · Sept. 2026<br>
+📜 <b>Introducción a la Ciberseguridad / IoT y Transformación Digital</b> · <i>Cisco Networking Academy</i> · Jul. 2026
 
 </div>
 
