@@ -2,7 +2,7 @@
 
 # Angel Rafael Caldas Ocmin
 
-**`DESARROLLADOR FULL STACK EN FORMACIÓN` `JAVA · SPRING BOOT · ANGULAR`**
+**`DESARROLLADOR FULL STACK` `JAVA · SPRING BOOT · ANGULAR`**
 
 [![Email](https://img.shields.io/badge/Email-acaldaso05%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:acaldaso05@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-angelcaldasdev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angel-rafael-caldas-ocm%C3%ADn-930b1a151/)
